@@ -1,0 +1,139 @@
+#ttw-panel {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 2147483647;
+  width: 260px;
+  background: #1e1e24;
+  color: #f0f0f5;
+  border: 1px solid #3a3a46;
+  border-radius: 8px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.4);
+  font-family: -apple-system, BlinkMacSystemFont, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif;
+  font-size: 12px;
+  user-select: none;
+  box-sizing: border-box;
+}
+
+#ttw-panel * {
+  box-sizing: border-box;
+}
+
+#ttw-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 10px;
+  background: #2b2b36;
+  border-bottom: 1px solid #3a3a46;
+  border-radius: 8px 8px 0 0;
+  cursor: move;
+  font-weight: 600;
+}
+
+#ttw-close {
+  background: transparent;
+  border: none;
+  color: #aaa;
+  font-size: 15px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 4px;
+}
+
+#ttw-close:hover {
+  color: #fff;
+}
+
+#ttw-body {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ttw-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ttw-btn {
+  flex: 1;
+  padding: 6px 8px;
+  border: 1px solid #454556;
+  border-radius: 5px;
+  background: #323240;
+  color: #fff;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.ttw-btn:hover {
+  background: #424254;
+}
+
+.ttw-btn.recording {
+  background: #d93025;
+  border-color: #f25c54;
+}
+
+.ttw-btn.playing {
+  background: #1e8e3e;
+  border-color: #34a853;
+}
+
+.ttw-label {
+  color: #bbb;
+  white-space: nowrap;
+}
+
+.ttw-input, .ttw-select {
+  background: #141418;
+  color: #fff;
+  border: 1px solid #454556;
+  border-radius: 4px;
+  padding: 3px 6px;
+  font-size: 12px;
+}
+
+.ttw-input {
+  width: 64px;
+}
+
+#ttw-status {
+  font-size: 11px;
+  color: #9aa0a6;
+  background: #15151a;
+  padding: 5px 7px;
+  border-radius: 4px;
+  line-height: 1.4;
+}
+
+.ttw-ripple {
+  position: fixed;
+  width: 24px;
+  height: 24px;
+  margin-left: -12px;
+  margin-top: -12px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 2147483646;
+  animation: ttw-pop 0.45s ease-out forwards;
+}
+
+.ttw-ripple.rec {
+  border: 2px solid #ff4d4f;
+  background: rgba(255, 77, 79, 0.25);
+}
+
+.ttw-ripple.play {
+  border: 2px solid #34a853;
+  background: rgba(52, 168, 83, 0.25);
+}
+
+@keyframes ttw-pop {
+  0% { transform: scale(0.4); opacity: 1; }
+  100% { transform: scale(1.6); opacity: 0; }
+}

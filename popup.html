@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>TinyTask Web</title>
+  <style>
+    body {
+      width: 240px;
+      margin: 0;
+      padding: 12px;
+      background: #1e1e24;
+      color: #f0f0f5;
+      font-family: -apple-system, BlinkMacSystemFont, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif;
+      font-size: 13px;
+    }
+    h3 {
+      margin: 0 0 10px 0;
+      font-size: 14px;
+    }
+    button {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 8px;
+      border: 1px solid #454556;
+      border-radius: 5px;
+      background: #323240;
+      color: #fff;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    button:hover { background: #424254; }
+    #open-panel { background: #1a73e8; border-color: #4285f4; }
+    #open-panel:hover { background: #1557b0; }
+    .tip {
+      font-size: 11px;
+      color: #9aa0a6;
+      line-height: 1.5;
+      margin-top: 4px;
+    }
+    #msg {
+      font-size: 11px;
+      color: #f28b82;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+<body>
+  <h3>TinyTask Web</h3>
+  <button id="open-panel">打开页面悬浮控制条</button>
+  <button id="rec">开始 / 停止录制 (Alt+R)</button>
+  <button id="play">开始 / 停止回放 (Alt+P)</button>
+  <div class="tip">
+    快捷键：<br/>
+    Alt+R：录制 / 停止录制<br/>
+    Alt+P：回放 / 停止回放<br/>
+    Esc：随时紧急停止
+  </div>
+  <div id="msg"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "TinyTask Web - 鼠标录制回放器",
+  "version": "1.0.0",
+  "description": "类 TinyTask 的浏览器鼠标点击录制与倍速循环回放插件，适配麒麟系统 Chromium 内核浏览器。",
+  "permissions": ["storage", "activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "TinyTask Web"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
